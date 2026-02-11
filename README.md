@@ -179,17 +179,3 @@ ascii-art-web/
 - Errors are displayed in the template when they occur.
 
 ---
-
-# 🚧 Future Improvements
-
-- Add more banner styles
-- Improve UI styling
-- Add JSON API endpoint
-- Add input validation enhancements
-- Deploy to a cloud platform (Render, Railway, etc.)
-
----
-
-## 📜 License
-
-This project is for educational purposes.
